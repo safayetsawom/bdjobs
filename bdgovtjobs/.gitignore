@@ -1,0 +1,16 @@
+# Scrapy
+*.pyc
+__pycache__/
+.scrapy/
+
+# Output files
+*.csv
+*.json
+*.jl
+
+# Virtual environment
+venv/
+.env
+
+# PyCharm
+.idea/
